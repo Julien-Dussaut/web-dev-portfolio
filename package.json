@@ -11,6 +11,9 @@
 		"lint:fix": "eslint src/**/*.{js,jsx,ts,tsx} --fix"
 	},
 	"dependencies": {
+		"@icons-pack/react-simple-icons": "^12.9.0",
+		"devicons-react": "^1.4.1",
+		"lucide-react": "^0.511.0",
 		"react": "^18.2.0",
 		"react-dom": "^18.2.0"
 	},
