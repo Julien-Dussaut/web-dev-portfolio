@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Dussaut;TonJulien;;;
+FN:Julien Dussaut
+TITLE:Développeur fullstack (Symfony / React)
+TEL;WORK;VOICE:+33 6 09 87 42 63
+EMAIL;WORK:dussautj@gmail.com
+URL;WORK:https://julien-dussaut.com/
+END:VCARD

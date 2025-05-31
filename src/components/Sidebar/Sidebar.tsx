@@ -56,7 +56,7 @@ export default function SideBar({ activeSection }: SideBarProps) {
       </nav>
       <nav className="flex justify-between w-2/6 lg:mb-10">
         <a
-          href="https://github.com"
+          href="https://github.com/Julien-Dussaut"
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
         >
           <svg
@@ -76,7 +76,7 @@ export default function SideBar({ activeSection }: SideBarProps) {
           </svg>
         </a>
         <a
-          href="https://linkedin.com"
+          href="https://www.linkedin.com/in/julien-dussaut/"
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
         >
           <svg
@@ -97,7 +97,7 @@ export default function SideBar({ activeSection }: SideBarProps) {
           </svg>
         </a>
         <a
-          href="https://julien-dussaut.com"
+          href="./../../../public/files/Julien dussaut.pdf"
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
         >
           <svg
@@ -119,7 +119,7 @@ export default function SideBar({ activeSection }: SideBarProps) {
           </svg>
         </a>
         <a
-          href="https://google.com"
+          href="./../../../public/files/Lettre-de-recommandation-Julien-Dussaut.pdf"
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
         >
           <svg
@@ -138,7 +138,8 @@ export default function SideBar({ activeSection }: SideBarProps) {
           </svg>
         </a>
         <a
-          href="https://google.com"
+          href="./../../../public/files/julien-dussaut.vcf"
+          download
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
         >
           <svg
