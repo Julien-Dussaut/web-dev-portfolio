@@ -126,7 +126,7 @@ export const getSoftSkillCategoryBgClass = (
 // Composant SoftSkills
 export default function SoftSkills() {
   return (
-    <div id="soft-skills" className="lg:min-h-screen">
+    <section id="soft-skills" className="lg:min-h-screen">
       <h3 className="pt-20 pb-2 text-cyan-400 border-b-2 border-b-stone-500 w-fit mx-auto">
         Compétences transversales
       </h3>
@@ -163,6 +163,6 @@ export default function SoftSkills() {
           );
         })}
       </section>
-    </div>
+    </section>
   );
 }

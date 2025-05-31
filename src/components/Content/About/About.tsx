@@ -2,7 +2,7 @@ import { UserRoundCog } from 'lucide-react';
 
 export default function About() {
   return (
-    <div id="about" className="lg:min-h-screen">
+    <section id="about" className="lg:min-h-screen">
       <h3 className="pt-20 pb-2 text-cyan-400 border-b-2 border-b-stone-500 w-fit flex justify-center mx-auto">
         <UserRoundCog className="mr-2" /> À propos
       </h3>
@@ -144,6 +144,6 @@ export default function About() {
         capable de voir plus loin que le développement en cours afin d&apos;être
         force de proposition.
       </p>
-    </div>
+    </section>
   );
 }

@@ -205,7 +205,7 @@ export const getCategoryBgClass = (category: Skill['category']): string => {
 // Composant HardSkills refactorisé
 export default function HardSkills() {
   return (
-    <div id="hard-skills" className="lg:min-h-screen">
+    <section id="hard-skills" className="lg:min-h-screen">
       <h3 className="pt-20 pb-2 text-cyan-400 border-b-2 border-b-stone-500 w-fit mx-auto">
         Compétences techniques
       </h3>
@@ -247,6 +247,6 @@ export default function HardSkills() {
           );
         })}
       </section>
-    </div>
+    </section>
   );
 }

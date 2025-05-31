@@ -1,4 +1,5 @@
 import About from './About/About';
+import Footer from './Footer/Footer';
 import HardSkills from './HardSkills/HardSkills';
 import Projects from './Projects/Projects';
 import SoftSkills from './SoftSkills/SoftSkills';
@@ -10,6 +11,7 @@ export default function Content() {
       <HardSkills />
       <SoftSkills />
       <Projects />
+      <Footer />
     </main>
   );
 }

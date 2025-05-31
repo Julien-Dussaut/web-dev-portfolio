@@ -1,23 +1,120 @@
+import {
+  SiExpress,
+  SiJavascript,
+  SiReact,
+  SiSass,
+  SiSwagger,
+  SiTypescript,
+} from '@icons-pack/react-simple-icons';
+import {
+  ExpressOriginal,
+  JavascriptOriginal,
+  ReactOriginal,
+  SassOriginal,
+  SwaggerOriginal,
+  TypescriptOriginal,
+} from 'devicons-react';
+
 export default function Projects() {
   return (
     <div id="projects" className="lg:min-h-screen">
-      <h3 className="pt-20 pb-2 text-cyan-400 border-b-2 border-b-stone-500 w-fit">
+      <h3 className="pt-20 mb-10 text-cyan-400 border-b-2 border-b-stone-500 w-fit mx-auto">
         Projets
       </h3>
-      <p className="pt-20">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae unde
-        veritatis, voluptatibus a perspiciatis impedit illum harum esse rerum
-        laborum. Harum maxime minus facilis debitis veniam repellat excepturi
-        aperiam quis! Illo quam qui ut fugit excepturi. Quibusdam temporibus
-        dolorum beatae a deserunt, repellat hic deleniti sunt esse fugiat itaque
-        veritatis enim autem consequatur voluptates rem dignissimos
-        exercitationem, unde at distinctio delectus perferendis rerum aliquid.
-        Sint odit excepturi assumenda perspiciatis a voluptatibus, rerum ratione
-        laudantium neque perferendis atque voluptates, numquam inventore
-        consectetur illo velit error alias! Facilis iure, dicta itaque,
-        necessitatibus blanditiis voluptatum delectus ipsam nisi aperiam quo
-        eveniet ut veniam!
-      </p>
+      <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article className="border-2 border-stone-500 rounded-lg">
+          <h4 className="bg-cyan-400 py-2 rounded-t-md text-center text-stone-800 font-bold">
+            Classements des pays du monde
+          </h4>
+          <p className="p-4 text-sm">
+            J&apos;ai trouvé cet exercice sur le site devchallenges.io. Le but
+            de l&apos;exercice était d&apos;intégrer la maquette proposée et de
+            récupérer les données depuis l&apos;API restcountries.com. Ce projet
+            m&apos;a permis d&apos;appréhender de manière plus concrète la
+            consommation d&apos;API avec{' '}
+            <a
+              href="#hard-skills"
+              className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
+            >
+              React
+            </a>
+            .
+          </p>
+          <p>
+            <a
+              href="https://gray-walk.surge.sh/"
+              className="block w-1/2 mx-auto text-center px-2 mb-4 rounded-lg border-2 border-stone-800 text-cyan-400 hover:bg-cyan-400 hover:text-stone-800 transition-all duration-500"
+            >
+              Visiter le site
+            </a>
+          </p>
+          <aside className="border-t-2 flex justify-around py-2">
+            <p className="group">
+              <SiReact className="group-hover:hidden" size={40} />
+              <ReactOriginal className="hidden group-hover:block" size={40} />
+            </p>
+            <p className="group">
+              <SiTypescript className="group-hover:hidden" size={40} />
+              <TypescriptOriginal
+                className="hidden group-hover:block"
+                size={40}
+              />
+            </p>
+            <p className="group">
+              <SiSass className="group-hover:hidden" size={40} />
+              <SassOriginal className="hidden group-hover:block" size={40} />
+            </p>
+          </aside>
+        </article>
+        <article className="border-2 border-stone-500 rounded-lg">
+          <h4 className="bg-cyan-400 py-2 rounded-t-md text-center text-stone-800 font-bold">
+            API REST
+          </h4>
+          <p className="p-4 text-sm">
+            Ce projet était à l&apos;origine un test technique cependant, il
+            démontre bien ma logique de développement. L&apos;API a été déployé
+            sur onrender.com, elle est visible{' '}
+            <a
+              href="https://test-back-qualiextra.onrender.com/"
+              className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
+            >
+              ici
+            </a>
+            . L&apos;API dispose d&apos;un readme pour le déploiement et
+            d&apos;un{' '}
+            <a
+              href="https://test-back-qualiextra.onrender.com/"
+              className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
+            >
+              swagger
+            </a>{' '}
+            pour la documentation.
+            <a
+              href="https://gray-walk.surge.sh/"
+              className="block w-1/2 mx-auto text-center px-2 mb-4 rounded-lg border-2 border-stone-800 text-cyan-400 hover:bg-cyan-400 hover:text-stone-800 transition-all duration-500"
+            >
+              Voir le repository
+            </a>
+          </p>
+          <aside className="border-t-2 flex justify-around py-2">
+            <p className="group">
+              <SiExpress className="group-hover:hidden" size={40} />
+              <ExpressOriginal className="hidden group-hover:block" size={40} />
+            </p>
+            <p className="group">
+              <SiJavascript className="group-hover:hidden" size={40} />
+              <JavascriptOriginal
+                className="hidden group-hover:block"
+                size={40}
+              />
+            </p>
+            <p className="group">
+              <SiSwagger className="group-hover:hidden" size={40} />
+              <SwaggerOriginal className="hidden group-hover:block" size={40} />
+            </p>
+          </aside>
+        </article>
+      </section>
     </div>
   );
 }

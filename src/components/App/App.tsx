@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Content from '../Content/Content';
 import Scroll from '../Scroll/Scroll';
+import ScrollUp from '../Scroll/ScrollUp';
 import SideBar from '../Sidebar/Sidebar';
 import './App.scss';
 
@@ -70,6 +71,7 @@ function App() {
       />
       <SideBar activeSection={activeSection} />
       <Content />
+      <ScrollUp />
       <Scroll />
     </div>
   );
