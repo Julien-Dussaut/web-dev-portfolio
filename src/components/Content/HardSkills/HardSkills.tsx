@@ -236,9 +236,7 @@ export default function HardSkills() {
               </h4>
               <p
                 className={`
-                text-left ${
-                  skill.isMain ? 'text-gray-300 font-semibold' : 'text-gray-300'
-                }
+                text-justify
               `}
               >
                 {skill.description}

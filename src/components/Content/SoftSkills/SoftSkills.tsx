@@ -154,7 +154,7 @@ export default function SoftSkills() {
               </h4>
               <p
                 className={`
-                text-left 
+                text-justify
               `}
               >
                 {skill.description}

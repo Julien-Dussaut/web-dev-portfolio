@@ -26,7 +26,7 @@ export default function Projects() {
           <h4 className="bg-cyan-400 py-2 rounded-t-md text-center text-stone-800 font-bold">
             Classements des pays du monde
           </h4>
-          <p className="p-4 text-sm">
+          <p className="p-4 text-sm text-justify">
             J&apos;ai trouvé cet exercice sur le site devchallenges.io. Le but
             de l&apos;exercice était d&apos;intégrer la maquette proposée et de
             récupérer les données depuis l&apos;API restcountries.com. Ce projet
@@ -43,7 +43,7 @@ export default function Projects() {
           <p>
             <a
               href="https://gray-walk.surge.sh/"
-              className="block w-1/2 mx-auto text-center px-2 mb-4 rounded-lg border-2 border-stone-800 text-cyan-400 hover:bg-cyan-400 hover:text-stone-800 transition-all duration-500"
+              className="block w-2/3 lg:w-1/2 mx-auto text-center px-2 mb-4 rounded-lg border-2 border-stone-800 text-cyan-400 hover:bg-cyan-400 hover:text-stone-800 transition-all duration-500"
             >
               Visiter le site
             </a>
@@ -70,7 +70,7 @@ export default function Projects() {
           <h4 className="bg-cyan-400 py-2 rounded-t-md text-center text-stone-800 font-bold">
             API REST
           </h4>
-          <p className="p-4 text-sm">
+          <p className="p-4 text-sm text-justify">
             Ce projet était à l&apos;origine un test technique cependant, il
             démontre bien ma logique de développement. L&apos;API a été déployé
             sur onrender.com, elle est visible{' '}
@@ -91,7 +91,7 @@ export default function Projects() {
             pour la documentation.
             <a
               href="https://gray-walk.surge.sh/"
-              className="block w-1/2 mx-auto text-center px-2 mb-4 rounded-lg border-2 border-stone-800 text-cyan-400 hover:bg-cyan-400 hover:text-stone-800 transition-all duration-500"
+              className="block w-2/3 lg:w-1/2 mx-auto text-center px-2 mb-4 rounded-lg border-2 border-stone-800 text-cyan-400 hover:bg-cyan-400 hover:text-stone-800 transition-all duration-500"
             >
               Voir le repository
             </a>

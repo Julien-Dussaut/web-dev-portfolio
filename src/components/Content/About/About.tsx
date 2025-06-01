@@ -6,7 +6,7 @@ export default function About() {
       <h3 className="pt-20 pb-2 text-cyan-400 border-b-2 border-b-stone-500 w-fit flex justify-center mx-auto">
         <UserRoundCog className="mr-2" /> À propos
       </h3>
-      <p className="py-16">
+      <p className="py-16 text-justify">
         Je transforme des concepts complexes en solutions numériques élégantes
         et performantes et j&apos;attache une grande importance au respect des
         bonnes pratiques du développement web afin d&apos;optimiser
@@ -62,7 +62,7 @@ export default function About() {
         </a>{' '}
         sont des compétences que je saurais mettre à votre service.
       </p>
-      <p className="py-16">
+      <p className="py-16 text-justify">
         Je navigue aisément entre le backend et le frontend.{' '}
         <a
           href="#hard-skills"
@@ -116,7 +116,7 @@ export default function About() {
         </a>{' '}
         accèlere mon processus de développement grâce au typage des données.
       </p>
-      <p className="py-16">
+      <p className="py-16 text-justify">
         Au-delà des lignes de code, je crois profondément en la valeur de la{' '}
         <a
           href="#soft-skills"
