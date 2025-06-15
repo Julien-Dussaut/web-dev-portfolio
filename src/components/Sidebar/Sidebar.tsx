@@ -97,8 +97,9 @@ export default function SideBar({ activeSection }: SideBarProps) {
           </svg>
         </a>
         <a
-          href="./../../../public/files/Julien dussaut.pdf"
+          href="./../../../files/Julien dussaut.pdf"
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
+          download
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -119,8 +120,9 @@ export default function SideBar({ activeSection }: SideBarProps) {
           </svg>
         </a>
         <a
-          href="./../../../public/files/Lettre-de-recommandation-Julien-Dussaut.pdf"
+          href="./../../../files/Lettre-de-recommandation-Julien-Dussaut.pdf"
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
+          download
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -138,9 +140,9 @@ export default function SideBar({ activeSection }: SideBarProps) {
           </svg>
         </a>
         <a
-          href="./../../../public/files/julien-dussaut.vcf"
-          download
+          href="./../../../files/julien-dussaut.vcf"
           className="hover:bg-cyan-300 hover:text-slate-800 p-1 rounded-lg transition-all duration-300"
+          download
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
