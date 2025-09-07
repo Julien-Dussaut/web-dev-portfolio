@@ -35,7 +35,7 @@ export default function Projects() {
             web plus moderne et avec un espace membre afin de pouvoir gérer plus
             facilement les inscriptions et le suivi des paiements des membres.
             <br />
-            Le site se compose d&apos;un front en
+            Le site se compose d&apos;un front en{' '}
             <a
               href="#hard-skills"
               className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
@@ -49,20 +49,20 @@ export default function Projects() {
             >
               Express
             </a>{' '}
-            en
+            en{' '}
             <a
               href="#hard-skills"
               className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
             >
               Typescript
-            </a>
-            avec
+            </a>{' '}
+            avec{' '}
             <a
               href="#hard-skills"
               className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
             >
               Prisma
-            </a>
+            </a>{' '}
             comme ORM.
             <br />
             Afin de garantir une sécurité idéale, j&apos;ai opté pour les
