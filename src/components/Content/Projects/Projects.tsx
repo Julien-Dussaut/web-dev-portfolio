@@ -1,6 +1,8 @@
 import {
   SiExpress,
   SiJavascript,
+  SiNextdotjs,
+  SiPrisma,
   SiReact,
   SiSass,
   SiSwagger,
@@ -9,6 +11,8 @@ import {
 import {
   ExpressOriginal,
   JavascriptOriginal,
+  NextjsOriginal,
+  PrismaOriginal,
   ReactOriginal,
   SassOriginal,
   SwaggerOriginal,
@@ -22,6 +26,78 @@ export default function Projects() {
         Projets
       </h3>
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article className="border-2 border-stone-500 rounded-lg">
+          <h4 className="bg-cyan-400 py-2 rounded-t-md text-center text-stone-800 font-bold">
+            Jiu-jitsu brésilien - Montgeron
+          </h4>
+          <p className="p-4 text-sm text-justify">
+            J&apos;ai proposé à mon club de sport de développer un nouveau site
+            web plus moderne et avec un espace membre afin de pouvoir gérer plus
+            facilement les inscriptions et le suivi des paiements des membres.
+            <br />
+            Le site se compose d&apos;un front en
+            <a
+              href="#hard-skills"
+              className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
+            >
+              NextJs
+            </a>{' '}
+            et d&apos;une API{' '}
+            <a
+              href="#hard-skills"
+              className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
+            >
+              Express
+            </a>{' '}
+            en
+            <a
+              href="#hard-skills"
+              className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
+            >
+              Typescript
+            </a>
+            avec
+            <a
+              href="#hard-skills"
+              className="inline-block text-cyan-400 hover:-translate-y-1 transition-transform duration-500"
+            >
+              Prisma
+            </a>
+            comme ORM.
+            <br />
+            Afin de garantir une sécurité idéale, j&apos;ai opté pour les
+            cookies httpOnly.
+          </p>
+          <p>
+            <a
+              href="https://jiu-jitsu-bresilien-montgeron.vercel.app/"
+              className="block w-2/3 lg:w-1/2 mx-auto text-center px-2 mb-4 rounded-lg border-2 border-stone-800 text-cyan-400 hover:bg-cyan-400 hover:text-stone-800 transition-all duration-500"
+            >
+              Visiter le site
+            </a>
+          </p>
+          <aside className="border-t-2 flex justify-around py-2">
+            <p className="group">
+              <SiNextdotjs className="group-hover:hidden" size={40} />
+              <NextjsOriginal className="hidden group-hover:block" size={40} />
+            </p>
+            <p className="group">
+              <SiExpress className="group-hover:hidden" size={40} />
+              <ExpressOriginal className="hidden group-hover:block" size={40} />
+            </p>
+            <p className="group">
+              <SiTypescript className="group-hover:hidden" size={40} />
+              <TypescriptOriginal
+                className="hidden group-hover:block"
+                size={40}
+              />
+            </p>
+            <p className="group">
+              <SiPrisma className="group-hover:hidden" size={40} />
+              <PrismaOriginal className="hidden group-hover:block" size={40} />
+            </p>
+          </aside>
+        </article>
         <article className="border-2 border-stone-500 rounded-lg">
           <h4 className="bg-cyan-400 py-2 rounded-t-md text-center text-stone-800 font-bold">
             Classements des pays du monde
