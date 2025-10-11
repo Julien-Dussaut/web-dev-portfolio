@@ -4,6 +4,43 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'Cascadia Code';
+  src: url('/fonts/cascadia/CascadiaMono.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter/Inter-Medium.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/poppins/Poppins-Medium.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
 .App {
   scroll-behavior: smooth;
 }
+html {
+  scroll-padding-top: 7rem;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+// #skills-container > * {
+//   position: absolute;
+// }
+
+// #skills-container:last-child {
+//   border: 4px solid green;
+// }
